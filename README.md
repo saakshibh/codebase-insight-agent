@@ -8,7 +8,7 @@ Smart Retrieval: Employs ChromaDB for efficient vector storage and semantic sear
 
 Citations: Automatically cites specific files from your repository to support its answers.
 
-Deployment Ready: Fully configured for deployment on Streamlit Community Cloud.
+Deployment Ready: Fully configured for deployment on Streamlit Community Cloud -- https://codebase-insight-agent-gryzdyslvpyjpzwas5a88p.streamlit.app/
 
 🛠️ Tech Stack
 Language: Python
